@@ -12,6 +12,14 @@
                class="text-white hover:bg-blue-700 px-3 py-2 rounded-md transition">
                 Buat User
             </a>
+            <a href="{{ url('/matakuliah') }}" 
+               class="text-white hover:bg-blue-700 px-3 py-2 rounded-md transition">
+                Daftar User
+            </a>
+            <a href="{{ route('matakuliah.create') }}" 
+               class="text-white hover:bg-blue-700 px-3 py-2 rounded-md transition">
+                Buat User
+            </a>
         </div>
     </div>
 </nav>
