@@ -9,6 +9,7 @@
 <body>
     
     @include('layouts.navbar')
+    @include('layouts.notif')
     @yield('content')
     @include('layouts.footer')
 </body>

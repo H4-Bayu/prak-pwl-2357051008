@@ -14,11 +14,11 @@
             </a>
             <a href="{{ url('/matakuliah') }}" 
                class="text-white hover:bg-blue-700 px-3 py-2 rounded-md transition">
-                Daftar User
+                Daftar Mata Kuliah
             </a>
             <a href="{{ route('matakuliah.create') }}" 
                class="text-white hover:bg-blue-700 px-3 py-2 rounded-md transition">
-                Buat User
+                Buat Mata Kuliah
             </a>
         </div>
     </div>
